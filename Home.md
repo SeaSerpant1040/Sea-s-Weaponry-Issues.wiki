@@ -8,7 +8,7 @@ Welcome to the official wiki for **Sea's Weaponry**! This mod compiles the most 
 
 *   **[How to Obtain Items](#-how-to-obtain-items)** — Quick reference for special item generation rituals.
 *   **[Required Dependencies](#-required-dependencies)** — Mod installation requirements.
-*   **[Issue Tracker](https://github.com)** — Report bugs or unexpected behavior.
+*   **[Issue Tracker](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/issues)** — Report bugs or unexpected behavior.
 *   **[Modrinth Project Page](https://modrinth.com/mod/seas-weaponry)** — Download the latest Fabric releases.
 
 ---
