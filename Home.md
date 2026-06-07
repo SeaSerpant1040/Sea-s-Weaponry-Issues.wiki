@@ -51,4 +51,4 @@ Sea's Weaponry requires the following environment setup to function correctly:
 ---
 
 ## 📢 Bug Reporting
-If you run into issues, visual glitches with the 3D models, or multiplayer server crashes, please submit a formal report directly to our official [GitHub Issues Page](https://github.com).
+If you run into issues, visual glitches with the 3D models, or multiplayer server crashes, please submit a formal report directly to our official [GitHub Issues Page][(https://github.com)](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/issues).
