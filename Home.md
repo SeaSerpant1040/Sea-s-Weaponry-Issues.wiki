@@ -38,7 +38,7 @@ Some of the most powerful materials and mystical tools in this mod cannot be cra
 Sea's Weaponry requires the following environment setup to function correctly:
 *   **Platform:** Fabric (Java Edition)
 *   **Version:** 1.20.1
-*   **Dependency:** [Fabric API](https://modrinth.com) (Make sure you are running the latest version compatible with your game client/server).
+*   **Dependency:** [Fabric API](https://modrinth.com/mod/fabric-api) (Make sure you are running the latest version compatible with your game client/server).
 
 ---
 
