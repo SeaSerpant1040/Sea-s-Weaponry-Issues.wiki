@@ -30,6 +30,24 @@ To activate the latent energy within a Soul Brick, it must be slow-roasted over 
 * **Cooking Time:** 30 Seconds (600 Ticks)
 * **Experience Granted:** 0.35 XP
 
+## 🌙 Magic Items 
+
+Some of the most powerful materials and mystical tools in this mod cannot be crafted normally. Follow these steps to obtain them:
+
+### 🔮 Nebula Prism
+1. Activate a vanilla **Beacon**.
+2. Place a **Resonating Amethyst** directly beneath the beacon block.
+3. Right-click the active beacon with an **Amethyst Shard**.
+
+### 🐉 Dragon Scales
+1. Fill a **Cauldron** completely with water.
+2. Right-click a **Dragon Head** into the water-filled cauldron to carefully peel off its scales.
+
+### 🧶 Yarn Skein
+1. Equip a pair of **Shears**.
+2. Right-click a **Tamed Cat** to harvest its fur safely.
+3. *Note: It takes 5 real-life minutes for a cat to regenerate its coat before you can harvest yarn again.*
+
 ---
 
 ## 🔮 Elemental Orbs
