@@ -1,5 +1,7 @@
 # ⚔️ Weapons, Equipment & Armor Directory
 
+> 🚀 **Upcoming Content Alert:** More items and weapons will be added to this list in future updates! Keep an eye on this page and our official Modrinth releases to see what new gear arrives next.
+
 Welcome to the central armory for **Sea's Weaponry**. This master directory contains the official crafting blueprints, structural layouts, and smithing upgrade formulas for all custom 3D weapons, tools, staves, and endgame armor.
 
 ---
