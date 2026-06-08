@@ -1,4 +1,38 @@
-# 🔮 Elemental Orbs
+# 📦 Misc Items
+
+This section covers the miscellaneous materials, unique drops, and mystical catalysts found throughout **Sea's Weaponry**. These items serve as core crafting components for advanced tools and legendary gear.
+
+---
+
+## 👻 Souls & Soul Bricks
+
+By combining resources from the Nether with high-value metals, players can unlock advanced soul-infused components.
+
+### 1. Souls
+* **How to Obtain:** Acquired by locating and breaking blocks of [Charged Soul Soil](Custom-Blocks#🔥-charged-soul-soil) inside the Nether's Soul Sand Valley.
+
+### 2. Soul Brick
+* **Ingredients:** 8x Soul, 1x Netherite Ingot
+
+
+
+| | | |
+| :---: | :---: | :---: |
+| Soul | Soul | Soul |
+| Soul | Netherite Ingot | Soul |
+| Soul | Soul | Soul |
+
+### 3. Charged Soul Brick (Campfire Cooking)
+To activate the latent energy within a Soul Brick, it must be slow-roasted over an open flame.
+
+* **Cooking Station:** Campfire
+* **Input Material:** 1x Soul Brick
+* **Cooking Time:** 30 Seconds (600 Ticks)
+* **Experience Granted:** 0.35 XP
+
+---
+
+## 🔮 Elemental Orbs
 
 **Elemental Orbs** are powerful catalyst items added in version 1.0.2. They encapsulate the raw forces of nature and are primary crafting components used to forge elite mystical tools and cinematic 3D weapons.
 
@@ -18,6 +52,7 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 * **Ingredients:** 4x Amethyst Shard, 1x Feather
 
 
+
 | | | |
 | :---: | :---: | :---: |
 | | Amethyst Shard | |
@@ -26,6 +61,7 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 
 ### ⛰️ Earth Orb
 * **Ingredients:** 4x Amethyst Shard, 1x Cobbled Deepslate
+
 
 
 | | | |
@@ -38,6 +74,7 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 * **Ingredients:** 4x Copper Ingot, 1x Magma Cream
 
 
+
 | | | |
 | :---: | :---: | :---: |
 | | Copper Ingot | |
@@ -46,6 +83,7 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 
 ### 💧 Water Orb
 * **Ingredients:** 4x Copper Ingot, 1x Water Bucket
+
 
 
 | | | |
@@ -59,5 +97,4 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 ---
 
 ## 📖 See Also
-* [Excalibur Guide](link-to-excalibur) — Forge the ultimate legendary blade.
-* [Nebula Prism Guide](link-to-nebula-prism) — Learn how to activate the beacon resonation mechanic.
+* [Weapons & Equipment Directory](Weapons-and-Equipment) — View the blueprints for all custom blades, staves, and armor.
