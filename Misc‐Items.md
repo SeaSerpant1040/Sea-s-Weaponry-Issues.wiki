@@ -115,4 +115,4 @@ All four Elemental Orbs are created using a cross pattern in a standard **3x3 Cr
 ---
 
 ## 📖 See Also
-* [Weapons & Equipment Directory](Weapons-and-Equipment) — View the blueprints for all custom blades, staves, and armor.
+* [Weapons & Equipment Directory](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Weapons%E2%80%90and%E2%80%90Equipment) — View the blueprints for all custom blades, staves, and armor.
