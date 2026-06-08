@@ -9,8 +9,8 @@ In addition to legendary 3D weapons, **Sea's Weaponry** introduces custom block 
 **Charged Soul Soil** is a natural, energy-infused block that populates the underworld.
 
 * 🗺️ **World Generation:** Spawns naturally throughout the treacherous **Soul Sand Valley** biome in the Nether.
-* ⛏️ **Harvesting Requirements:** Must be broken using a pickaxe tool tier to safely harvest its blocks.
-* 🧪 **Primary Function:** *[acts as a crafting item or used to fuel custom mechanics!]*
+* ⛏️ **Harvesting Requirements:** Must be broken using a pickaxe to harvest.
+* 🧪 **Primary Function:** Breaking this block rewards the player with raw [Souls](Misc-Items#👻-souls), which are vital for endgame smithing.
 
 ---
 
@@ -35,4 +35,4 @@ The **Resonating Amethyst** is an advanced functional block used to activate wor
 
 ## 📖 Related Directories
 * [Weapons & Equipment Guide](Weapons-and-Equipment) — View the recipes for all custom blades, staves, and armors.
-* [Elemental Orbs Guide](Elemental-Orbs) — Learn how to craft the raw catalysts for world-tier progressions.
+* [Misc Items Directory](Misc-Items) — Check out the crafting processes for Souls and Bricks.
