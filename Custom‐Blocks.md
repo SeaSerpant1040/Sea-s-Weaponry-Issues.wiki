@@ -10,7 +10,7 @@ In addition to legendary 3D weapons, **Sea's Weaponry** introduces custom block 
 
 * 🗺️ **World Generation:** Spawns naturally throughout the treacherous **Soul Sand Valley** biome in the Nether.
 * ⛏️ **Harvesting Requirements:** Must be broken using a pickaxe to harvest.
-* 🧪 **Primary Function:** Breaking this block rewards the player with raw [Souls](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Misc%E2%80%90Items#1-souls), which are vital for endgame smithing.
+* 🧪 **Primary Function:** Breaking this block rewards the player with raw [Souls](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Misc%E2%80%90Items#-misc-items), which are vital for endgame smithing.
 
 ---
 
