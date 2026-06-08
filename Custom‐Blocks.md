@@ -34,5 +34,5 @@ The **Resonating Amethyst** is an advanced functional block used to activate wor
 ---
 
 ## 📖 Related Directories
-* [Weapons & Equipment Guide](Weapons-and-Equipment) — View the recipes for all custom blades, staves, and armors.
-* [Misc Items Directory](Misc-Items) — Check out the crafting processes for Souls and Bricks.
+* [Weapons & Equipment Guide](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Weapons%E2%80%90and%E2%80%90Equipment) — View the recipes for all custom blades, staves, and armors.
+* [Misc Items Directory](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Misc%E2%80%90Items) — Check out the crafting processes for Souls and Bricks.
