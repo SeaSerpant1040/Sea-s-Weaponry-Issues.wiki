@@ -1,9 +1,9 @@
 ### 🗺️ Navigation
 
-* **[[Home]]**
-* **[[Weapons-and-Equipment]]**
-* **[[Custom-Blocks]]**
-* **[[Misc-Items]]**
+* **[🏠 Home](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki)**
+* **[⚔️ Weapons & Equipment](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Weapons%E2%80%90and%E2%80%90Equipment)**
+* **[🧱 Custom Blocks](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Custom%E2%80%90Blocks)**
+* **[📦 Misc Items](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Misc%E2%80%90Items)**
 
 ---
 
