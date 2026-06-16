@@ -1,3 +1,5 @@
+<img width="1114" height="127" alt="seasweaponry" src="https://github.com/user-attachments/assets/d9bd2651-7502-44ca-8b54-e75210e1854e" />
+
 # ⚔️ Welcome to the Sea's Weaponry Wiki
 
 Welcome to the official wiki for **Sea's Weaponry**! This mod compiles the most iconic combat gear from across SeaSerpant1040's mods alongside completely exclusive new creations. Here you will find mechanics, drop guides, and recipes to master powerful 3D weapons, mystical blades, and unique survival items.
