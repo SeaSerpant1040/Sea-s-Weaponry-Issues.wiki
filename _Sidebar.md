@@ -5,6 +5,7 @@
 * **[🧱 Custom Blocks](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Custom%E2%80%90Blocks)**
 * **[📦 Misc Items](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Misc%E2%80%90Items)**
 * **[🛠️ Development Team](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Mod-Creators-&-Contributors)**
+* **[🧭 Upcoming Content](https://github.com/SeaSerpant1040/Sea-s-Weaponry-Issues/wiki/Upcoming%E2%80%90Content)**
 
 ---
 
