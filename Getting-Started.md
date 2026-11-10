@@ -1,32 +1,38 @@
-# Getting Started
+# 🚀 Getting Started
 
-Thanks for checking out Sea's Weaponry!
+Thanks for checking out Sea's Weaponry! This page will help you get the mod installed and running the right way.
 
-## Before you install
+## Before you begin
 Make sure you have:
 - Minecraft: Java Edition
 - Fabric Loader
 - Fabric API
 - Java 17 or newer
-- A compatible game version for the mod release you are installing
+- A compatible version of Sea's Weaponry for your game version
 
-## Recommended setup
-- Use the latest stable Fabric Loader version for your Minecraft version
-- Make sure Fabric API is installed
-- Do not mix mod versions from different Minecraft releases
-- Keep your modpack or launcher configuration consistent
+## ✅ Recommended setup
+- Use the correct Minecraft version for the mod version you downloaded
+- Install Fabric Loader first
+- Install Fabric API before launching the game
+- Keep your mod setup clean and avoid conflicting mods
 
-## Install steps
+## Installation steps
 1. Install Fabric Loader for the correct Minecraft version.
 2. Install Fabric API.
-3. Download Sea's Weaponry from the official Modrinth page or release source.
-4. Place the mod file in your `mods` folder.
-5. Launch Minecraft and verify the mod loads without errors.
+3. Download Sea's Weaponry from the official source.
+4. Put the mod file into your `mods` folder.
+5. Launch Minecraft and check if the mod loads correctly.
 
-## Verify installation
-Open the game and check:
-- the mod appears in the mod list
-- there are no crash logs during startup
-- the game loads normally
+## 🧭 Where is the mods folder?
+Typical locations:
+- Windows: `%appdata%\.minecraft\mods`
+- Linux: `~/.minecraft/mods`
+- macOS: `~/Library/Application Support/minecraft/mods`
 
-If the game crashes or the mod does not load, check the troubleshooting page.
+## 🩺 Verify it installed correctly
+After launching Minecraft:
+- confirm the mod appears in the mod list
+- ensure the game starts without crashing
+- check for any missing dependency warning
+
+If the mod does not appear or the game crashes, visit [Troubleshooting](Troubleshooting).
