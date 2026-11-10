@@ -1,28 +1,36 @@
-# Requirements & Compatibility
+# 🧩 Compatibility & Requirements
+
+Sea's Weaponry is built for specific versions and dependencies. Using the wrong versions may lead to crashes, missing features, or startup issues.
 
 ## Supported platform
 - Minecraft: Java Edition
 
-## Mod loader
+## Required modding tools
 - Fabric Loader
-
-## Required dependencies
 - Fabric API
 - Java 17+
 
-## Recommended versions
-Use versions that match the current mod release exactly. Mixing different versions of Minecraft, Fabric Loader, or Fabric API can cause startup or gameplay issues.
-
-## Compatibility notes
-- Sea's Weaponry is not compatible with Bedrock Edition
-- Some modpacks or shader setups may conflict with specific versions
-- Mods that heavily alter inventory, rendering, or game systems may cause unexpected behavior
-
-## Before reporting a bug
-Always include:
+## Recommended version matching
+Always match:
 - Minecraft version
 - Fabric Loader version
 - Fabric API version
 - Sea's Weaponry version
-- Whether it is a single-player or multiplayer issue
-- Any crash logs or screenshots if applicable
+
+If any of these are mismatched, the mod may fail to load or behave incorrectly.
+
+## ⚠️ Important compatibility notes
+- Sea's Weaponry is not compatible with Bedrock Edition
+- Certain modpacks or heavy compatibility mods may cause conflicts
+- Some gameplay mods may interfere with rendering, item behavior, or core systems
+
+## 🧪 Before reporting an issue
+Gather:
+- Minecraft version
+- Fabric Loader version
+- Fabric API version
+- Sea's Weaponry version
+- Whether the issue occurs in single-player or multiplayer
+- Crash logs or screenshots when relevant
+
+For more details, see [Bug Reporting](Bug-Reporting).
